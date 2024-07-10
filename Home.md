@@ -1,10 +1,1 @@
-![1 (1)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/3d3b1e6f-9764-4d3e-a5aa-30eaa206a7ce)
-
-![1 (9)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/42175ae3-0f18-45d0-91b1-9873d1f0efe6)
-![1 (8)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/73d6c702-0280-4ff0-acc8-f0e01bdd8f6c)
-![1 (6)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/17e13345-5b22-4eca-be5e-81a6856abde0)
-![1 (7)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/725ae579-847d-4501-afe6-e76e89ff3a65)
-![1 (2)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/4816e4ac-fb5f-400c-9d1f-327245d514a8)
-![1 (3)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/f8cbb947-d7ef-47bb-9f3a-03eac4ef10ae)
-![1 (4)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/bd49a130-ea73-4816-a6e3-7ebffc3e001f)
-![1 (5)](https://github.com/CarTmannn/leverkusen_ticket_app/assets/126959988/5231b0d4-eaee-4c06-bc41-ab7287dcc05f)
+welcome
